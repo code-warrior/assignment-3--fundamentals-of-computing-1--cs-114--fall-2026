@@ -6,8 +6,8 @@ public class Matrix {
 
   public Matrix(int size) {
     matrix = new int[size][size];
-    System.out.println("\tYour matrix is " + size + " x " + size);
-    System.out.println();
+    Print.pln("\tYour matrix is " + size + " x " + size);
+    Print.pln();
   }
 
   private void swap(int x1, int y1, int x2, int y2) {
@@ -23,24 +23,24 @@ public class Matrix {
       String line = "\t";
       for (int col = 0; col < n; col++) {
         if (row + col == n - 1) {
-          line += CLIColors.YELLOW + matrix[row][col] + CLIColors.NORMAL;
+          Print.p(CLIColors.YELLOW + matrix[row][col] + CLIColors.NORMAL);
         } else {
-          line += matrix[row][col];
+          Print.p(matrix[row][col]);
         }
 
         if (col < n - 1) {
-          line += "\t";
+          Print.p ("\t");
         }
       }
 
-      Print.p(line);
+      Print.pln();
     }
 
-    Print.p();
+    Print.pln();
   }
 
   public void populateMatrix() {
-    System.out.print("\tPopulating matrix...");
+    Print.p("\tPopulating matrix...");
     int n = matrix.length;
     int value = 1;
     for (int row = 0; row < n; row++) {
@@ -48,19 +48,19 @@ public class Matrix {
         matrix[row][col] = value++;
       }
     }
-    System.out.println("matrix populated");
-    System.out.println();
+    Print.pln("matrix populated");
+    Print.pln();
   }
 
   public void flipMatrix() {
-    System.out.print("\tFlipping matrix...");
+    Print.p("\tFlipping matrix...");
     int n = matrix.length;
     for (int row = 0; row < n; row++) {
       for (int col = 0; col < n - 1 - row; col++) {
         swap(row, col, n - 1 - row, n - 1 - col);
       }
     }
-    System.out.println("matrix flipped");
-    System.out.println();
+    Print.pln("matrix flipped");
+    Print.pln();
   }
 }
