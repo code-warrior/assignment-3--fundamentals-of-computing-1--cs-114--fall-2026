@@ -3,20 +3,20 @@ import helpers.Print;
 
 public class RunMatrix {
   public static void main(String[] args) {
-    Scanner scanner = new Scanner(System.in);
+    Scanner input = new Scanner (System.in);
     int size = 0;
 
     Print.pln();
     while (size <= 0) {
       System.out.print("\tPlease enter the size of your matrix: ");
-      if (scanner.hasNextInt()) {
-        size = scanner.nextInt();
+      if (input.hasNextInt()) {
+        size = input.nextInt();
         if (size <= 0) {
           Print.pln("\tPlease enter a number greater than 0.");
         }
       } else {
         Print.pln("\tThat's not a valid number.");
-        scanner.next();
+        input.next();
       }
     }
     Print.pln();
