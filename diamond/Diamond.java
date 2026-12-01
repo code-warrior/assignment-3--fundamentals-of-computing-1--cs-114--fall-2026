@@ -10,6 +10,7 @@ public class Diamond {
 
     if (size <= 0) {
       System.out.println("Please enter a positive number.");
+      input.close();
       return;
     }
     for (int row = 0; row < size; row++) {
@@ -17,34 +18,27 @@ public class Diamond {
       int stars;
 
       if (size % 2 == 1) {
-
-        int middle = size / 2;
         int distance = Math.min(row, size - 1 - row);
-
         stars = (distance * 2) + 1;
-
-        int spaces = (size - stars) / 2;
-
-        for (int i = 0; i < spaces; i++)
-          System.out.print(" ");
-
-        for (int i = 0; i < stars; i++)
-          System.out.print("*");
       } else {
-
         if (row <= size / 2) {
           stars = (row == 0) ? 1 : row * 2;
         } else {
           stars = (size - row) * 2;
         }
-        int spaces = (size - stars) / 2;
       }
+
+      int spaces = (size - stars) / 2;
+
       for (int i = 0; i < spaces; i++)
         System.out.print(" ");
-    }
-    for (int i = 0; i < stars; i++)
-      System.out.print("*");
-    System.out.println();
 
+      for (int i = 0; i < stars; i++)
+        System.out.print("*");
+
+      System.out.println();
+    }
+
+    input.close();
   }
 }
