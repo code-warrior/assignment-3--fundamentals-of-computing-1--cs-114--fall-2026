@@ -20,21 +20,25 @@ public class Matrix {
 
     public void printMatrix() {
 
-        String yellow = "\u001B[33m";
-        String reset = "\u001B[0m";
-
         for (int row = 0; row < matrix.length; row++) {
 
             for (int col = 0; col < matrix[row].length; col++) {
 
                 if (row + col == matrix.length - 1) {
 
-                    System.out.print(yellow + matrix[row][col] + reset + "\t");
+                    System.out.print("\u001B[33m");
+
+                    System.out.printf("%4d", matrix[row][col]);
+
+                    System.out.print("\u001B[0m");
+
+                } else {
+                    System.out.printf("%4d", matrix[row][col]);
                 }
+                System.out.println();
             }
             System.out.println();
         }
-        System.out.println();
     }
 
     public void populateMatrix() {
@@ -45,7 +49,7 @@ public class Matrix {
 
             for (int col = 0; col < matrix[row].length; col++) {
 
-                matrix[row][col] = number++;
+                matrix[row][col] = number;
 
                 number++;
             }
