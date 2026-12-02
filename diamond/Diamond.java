@@ -1,56 +1,61 @@
 import java.util.Scanner;
 
+
 public class Diamond {
-    public static void main(String[] args) {
-        Scanner scan = new Scanner(System.in);
+  public static void main(String[] args) {
+    Scanner scan = new Scanner(System.in);
 
-        System.out.println("Enter a number");
-        int size = scan.nextInt();
+    System.out.println("Enter a number");
 
-        if (size % 2 == 0) {
-            printEvenDiamond(size);
-        } else {
-            printOddDiamond(size);
-        }
+    int size = scan.nextInt();
+
+    if (size % 2 == 0) {
+      printEvenDiamond(size);
+    } else {
+      printOddDiamond(size);
     }
+  }
 
-    private static void printOddDiamond(int size) {
-        int middle = size / 2;
 
-        for (int row = 0; row < size; row++) {
-            int distance = Math.abs(middle - row);
-            int stars = size - 2 * distance;
+  private static void printOddDiamond(int size) {
+    int middleRow = size / 2;
 
-            for (int space = 0; space < distance; space++) {
-                System.out.print(" ");
-            }
-            for (int star = 0; star < stars; star++) {
-                System.out.print("*");
-            }
-            System.out.println();
-        }
+    for (int row = 0; row < size; row++) {
+      int distanceFromMiddle = Math.abs(middleRow - row);
+      int starCount = size - 2 * distanceFromMiddle;
+
+      printSpaces(distanceFromMiddle);
+
+      for (int star = 0; star < starCount; star++) {
+        System.out.print("*");
+      }
+
+      System.out.println();
     }
+  }
 
-    private static void printEvenDiamond(int size) {
-        int middle = size / 2;
+  
+  private static void printEvenDiamond(int size) {
+    int middleRow = size / 2;
 
-        
-        for (int row = 0; row <= size; row++) {
-            int distance = Math.abs(middle - row);
-            int stars = size - 2 * distance;
+    for (int row = 0; row <= size; row++) {
+      int distanceFromMiddle = Math.abs(middleRow - row);
+      int starCount = Math.max(1, size - 2 * distanceFromMiddle);
 
-            if (stars < 1) {
-                stars = 1;
-            }
+      printSpaces(size + 1 - starCount);
+      System.out.print("*");
 
-            int spaces = size + 1 - stars;
-            for (int space = 0; space < spaces; space++) {
-                System.out.print(" ");
-            }
-            for (int star = 0; star < stars; star++) {
-                System.out.print("* ");
-            }
-            System.out.println();
-        }
+      for (int star = 1; star < starCount; star++) {
+        System.out.print(" *");
+      }
+
+      System.out.println();
     }
+  }
+
+  private static void printSpaces(int count) {
+    for (int space = 0; space < count; space++) {
+      System.out.print(" ");
+    }
+  }
 }
