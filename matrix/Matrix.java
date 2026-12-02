@@ -10,7 +10,20 @@ public class Matrix {
   }
 
   public void printMatrix(){
+    for (int i = 0, j = 0; i < newArray.length; j++){
+      if ((newArray.length - 1) == (i + j))
+        System.out.print("\u001B[33m" + newArray[i][j] + "\t\u001B[0m");
+      else
+        System.out.print("\u001B[0m" + newArray[i][j] + "\t");
 
+      if ((newArray.length - 1) == j){
+        j = -1;
+        i += 1;
+        System.out.println();
+      }
+    }
+
+    System.out.println();
   }
 
   public void populateMatrix(){
