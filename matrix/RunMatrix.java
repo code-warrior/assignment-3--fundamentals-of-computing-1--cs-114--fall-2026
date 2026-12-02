@@ -5,7 +5,7 @@ public class RunMatrix {
   public static void main(String[] args) {
     Scanner input = new Scanner(System.in);
 
-    Print.p("Enter a positive number for the size of the matrix");
+    Print.p("Please enter the size of your matrix");
     int size = input.nextInt();
 
     while (size <= 0) {
