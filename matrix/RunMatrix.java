@@ -36,6 +36,6 @@ public class RunMatrix {
     Print.pln("\tPrinting flipped matrix:");
     m.printMatrix();
 
-    scanner.close();
+    input.close();
   }
 }
