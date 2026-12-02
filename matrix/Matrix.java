@@ -46,7 +46,7 @@ public class Matrix {
         for (int row = 0; row < n; row++) {
             for (int col = 0; col < n; col++) {
                 if (row < n - 1 - col) {
-                    swap(row, col, n - 1 - col, n - 1 - col);
+                    swap(row, col, n - 1 - row, n - 1 - col);
                 }
             }
         }
