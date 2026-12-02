@@ -15,20 +15,21 @@ public class Matrix {
     public void printMatrix() {
         int n = matrix.length;
 
-        int width = String.valueOf(n * n).length() + 1;
         for (int row = 0; row < n; row++) {
             for (int col = 0; col < n; col++) {
-                String cell = String.format("%" + width + "d", matrix[row][col]);
+                if (col > 0) {
+                    System.out.print("\t");
+                }
                 if (row + col == n - 1) {
-                    System.out.print("\u001B[33m" + cell + "\u001B[0m");
-
+                    System.out.print("\u001B[33m" + matrix[row][col] + "\u001B[0m");
                 } else {
-                    System.out.print(cell);
+                    System.out.print(matrix[row][col]);
                 }
             }
             System.out.println();
         }
         System.out.println();
+
     }
 
     public void populateMatrix() {
@@ -45,9 +46,7 @@ public class Matrix {
         for (int row = 0; row < n; row++) {
             for (int col = 0; col < n; col++) {
 
-                if (row + col < n - 1) {
-                    swap(row, col, n - 1 - col, n - 1 - row);
-                }
+                swap(row, col, n - 1 - col, n - 1 - col);
             }
         }
     }
