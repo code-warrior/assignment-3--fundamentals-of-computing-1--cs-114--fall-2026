@@ -5,12 +5,12 @@ public class Diamond {
     Scanner input = new Scanner(System.in);
 
     System.out.println("Enter a number");
-    int num = input.nextInt();
+    int number = input.nextInt();
 
-    if (num % 2 != 0) {
-      int spaces = num/2;
+    if (number % 2 != 0) {
+      int spaces = number/2;
       int stars = 1;
-      for (int rowCounter = 1; rowCounter <= num/2+1; rowCounter++){
+      for (int RowCounter = 1; RowCounter <= number/2+1; RowCounter++){
         for (int x = spaces; x > 0; x--)
           System.out.print(" ");
 
@@ -24,9 +24,9 @@ public class Diamond {
       }
 
       spaces = 1;
-      stars = num - 2;
+      stars = number - 2;
 
-      for (int rowCounter = 1; rowCounter <= num/2+1; rowCounter++){
+      for (int rowCounter = 1; rowCounter <= number/2+1; rowCounter++){
         for (int x = spaces; x > 0; x--){
           System.out.print(" ");
         }
@@ -41,11 +41,11 @@ public class Diamond {
       }
     } else {
 
-      int spaces = num - 1;
+      int spaces = number - 1;
       int stars = 1;
 
 
-      for (int rowCounter = 1; rowCounter <= num/2 + 1 ; rowCounter++){
+      for (int rowCounter = 1; rowCounter <= number/2 + 1 ; rowCounter++){
         for (int x = spaces; x > 0; x--){
           System.out.print(" ");
         }
@@ -68,16 +68,16 @@ public class Diamond {
         }
       }
 
-      if (num == 2) {
-      stars = num - 1;
-      spaces = 1;
+      if (number == 2) {
+        stars = number - 1;
+        spaces = 1;
       } else {
-        stars = num - 2;
+        stars = number - 2;
         spaces = 2;
 
       }
 
-      for (int rowCounter = 1; rowCounter <= num/2; rowCounter++){
+      for (int rowCounter = 1; rowCounter <= number/2; rowCounter++){
         for (int x = spaces; x > 0; x--){
           System.out.print(" ");
         }
@@ -90,7 +90,7 @@ public class Diamond {
         }
         System.out.println();
 
-        if (rowCounter == num/2 - 1){
+        if (rowCounter == number/2 - 1){
           stars -= 1;
           spaces += 1;
         } else {
