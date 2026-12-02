@@ -15,7 +15,6 @@ public class RunMatrix {
     Matrix myMatrix = new Matrix(size);
 
     System.out.println("Original Matrix:");
-    myMatrix.populateMatrix();
     myMatrix.printMatrix();
 
     System.out.println("Populated Matrix:");
