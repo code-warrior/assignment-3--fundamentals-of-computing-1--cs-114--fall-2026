@@ -1,6 +1,34 @@
+import java.util.Scanner;
+
 public class Matrix {
 
     private int[][] matrix;
+
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.println("Please enter the size of your martix: ");
+        int size = input.nextInt();
+
+        if (size <= 0) {
+            System.out.println("Please enter a positive integer.");
+        }else{
+            Matrix matrixObject = new Matrix(size);
+        
+            System.out.println("\nPrinting matrix with default values:");
+            matrixObject.printMatrix();
+
+            System.out.println("\nPopulated matrix:");
+            matrixObject.populateMatrix();
+            System.out.println("matrix populated");
+
+            System.out.println("\nFlipped matrix:");
+            matrixObject.flipMatrix();
+            System.out.println("matrix flipped");
+
+            System.out.println("\nPrinting flipped matrix:");
+            matrixObject.printMatrix();
+        }
 
     public Matrix(int size) {
 

@@ -11,19 +11,26 @@ public class RunMatrix {
     while (size <= 0) {
       System.out.println("Enter a positive number:");
       size = input.nextInt();
+    } else {
+    Matrix matrixObject = new Matrix(size);
+
+    System.out.println("\nPrinting matrix with default values:");
+   matrixObject.populateMatrix();
+
+    System.out.println("\nPopulated matrix:");
+    matrixObject.populateMatrix();
+    System.out.println("matrix populated");
+
+    System.out.println("\nPrinting matrix:");
+    matrixObject.printMatrix(); 
+    
+    System.out.println("Flipped Matrix...");
+    matrixObject.flipMatrix();
+    System.out.println("matrix flipped");
+
+    System.out.println("\nPrinting flipped matrix:");
+    matrixObject.printMatrix();
     }
-    Matrix myMatrix = new Matrix(size);
-
-    System.out.println("Original Matrix:");
-    myMatrix.printMatrix();
-
-    System.out.println("Populated Matrix:");
-    myMatrix.populateMatrix();
-    myMatrix.printMatrix();
-
-    System.out.println("Flipped Matrix:");
-    myMatrix.flipMatrix();
-    myMatrix.printMatrix();
 
     input.close();
   }
