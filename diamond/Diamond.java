@@ -26,12 +26,20 @@ public class Diamond {
   public static void main(String[] args) {
     Scanner input = new Scanner(System.in);
     int userinput = 0;
+    String userComfirmation = "";
+    boolean finished = false;
 
-    System.out.println("|| Enter a number");
-    userinput = input.nextInt();
+    while (finished != true) {
+      System.out.println("|| Enter a number");
+      userinput = input.nextInt();
 
-    for (int i = 0; i < userinput + ((userinput % 2 == 0) ? 1 : 0); i++){
-      CreateDiamond(userinput, i);
+      for (int i = 0; i < userinput + ((userinput % 2 == 0) ? 1 : 0); i++){
+        CreateDiamond(userinput, i);
+      }
+
+      System.out.println("|| Do you want try another number?\n|| type " + "\u001B[32m" + "y" + "\u001B[0m" + " else type any other character");
+      userComfirmation = input.next();
+      finished = (userComfirmation == "y") ? false : true;
     }
 
     System.out.println("|| Program is completed!");
