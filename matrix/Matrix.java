@@ -5,14 +5,12 @@ public class Matrix {
 
   private int[][] matrix;
 
-  
   public Matrix(int size) {
     matrix = new int[size][size];
 
     System.out.println("\n" + indent + "Your matrix is " + size + " \u00D7 " + size);
   }
 
-  
   private void swap(int x1, int y1, int x2, int y2) {
     int temporaryValue = matrix[x1][y1];
 
@@ -20,7 +18,6 @@ public class Matrix {
     matrix[x2][y2] = temporaryValue;
   }
 
-  
   public void printMatrix() {
     int size = matrix.length;
 
@@ -39,7 +36,6 @@ public class Matrix {
     }
   }
 
-  
   public void populateMatrix() {
     int size = matrix.length;
     int nextValue = 1;
@@ -56,7 +52,6 @@ public class Matrix {
     System.out.println("matrix populated");
   }
 
-  
   public void flipMatrix() {
     int size = matrix.length;
 
