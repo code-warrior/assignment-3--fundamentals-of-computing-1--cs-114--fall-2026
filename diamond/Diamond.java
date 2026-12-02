@@ -18,6 +18,10 @@ public class Diamond {
 
       starTotal = (center - (int) Math.abs(center - curLoop)) * 2 + 1;
     }
+
+    spaceTotal = (userInput - starTotal) / ((userInput % 2 != 0) ? 2 : 1);
+
+    System.out.println(" ".repeat(spaceTotal) + ((userInput % 2 != 0) ? "*".repeat(starTotal) : "* ".repeat(starTotal)));
   }
   public static void main(String[] args) {
     Scanner input = new Scanner(System.in);
