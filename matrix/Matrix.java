@@ -6,7 +6,7 @@ public class Matrix {
 
   public Matrix(int size) {
     matrix = new int[size][size];
-    Print.p("Matrix dimensions: " + size + "x" + size);
+    Print.p("Matrix dimensions: " + size + " x " + size);
   }
 
   public void printMatrix() {
@@ -53,8 +53,8 @@ public class Matrix {
       int diagonalCol = lastIndex - row;
 
       for (int col = 0; col < diagonalCol; col++){
-        int otherRow = lastIndex -col;
-        int otherCol = lastIndex - row;
+        int otherRow = lastIndex - row;
+        int otherCol = lastIndex - col;
 
         swap(col, row, otherCol, otherRow);
       }
