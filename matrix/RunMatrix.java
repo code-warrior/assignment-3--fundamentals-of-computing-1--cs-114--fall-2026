@@ -2,34 +2,19 @@ import java.util.Scanner;
 
 public class RunMatrix {
   public static void main(String[] args) {
-
     Scanner input = new Scanner(System.in);
-
-    System.out.println("Enter a positive number:");
-    int size = input.nextInt();
-
-    while (size <= 0) {
-      System.out.println("Enter a positive number:");
+    int size;
+    do {
+      System.out.println("Enter a positive number");
       size = input.nextInt();
-    }
-    Matrix matrixObject = new Matrix(size);
+    } while (size <= 0);
 
-    System.out.println("\nPrinting matrix with default values:");
-    matrixObject.populateMatrix();
-
-    System.out.println("\nPopulated matrix:");
-    matrixObject.populateMatrix();
-    System.out.println("matrix populated");
-
-    System.out.println("\nPrinting matrix:");
-    matrixObject.printMatrix();
-
-    System.out.println("Flipped Matrix...");
-    matrixObject.flipMatrix();
-    System.out.println("matrix flipped");
-
-    System.out.println("\nPrinting flipped matrix:");
-    matrixObject.printMatrix();
+    Matrix m = new Matrix(size);
+    m.printMatrix(); // all 0s
+    m.populateMatrix();
+    m.printMatrix(); // 1 to size*size
+    m.flipMatrix();
+    m.printMatrix(); // flipped
     input.close();
   }
 }
