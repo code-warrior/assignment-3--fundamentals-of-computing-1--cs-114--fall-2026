@@ -4,6 +4,13 @@ public class Diamond {
   public static void CreateDiamond(int userInput, int curLoop) {
     int starTotal = 0;
     int spaceTotal = 0;
+
+    if (userInput % 2 == 0){
+
+    }
+    else{
+
+    }
   }
   public static void main(String[] args) {
     Scanner input = new Scanner(System.in);
