@@ -15,7 +15,8 @@ public class Diamond {
 
 
     } else {
-
+      int [][] oddArray = new int[diamondSize][diamondSize];
+      
 
     }
 
