@@ -1,20 +1,18 @@
-import java.util.Scanner;
-
 public class Matrix {
 
     private int[][] matrix;
 
-    public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
+    (Scanner input = new Scanner(System.in))
+    {
 
         System.out.println("Please enter the size of your martix: ");
         int size = input.nextInt();
 
         if (size <= 0) {
             System.out.println("Please enter a positive integer.");
-        }else{
+        } else {
             Matrix matrixObject = new Matrix(size);
-        
+
             System.out.println("\nPrinting matrix with default values:");
             matrixObject.printMatrix();
 
@@ -29,6 +27,8 @@ public class Matrix {
             System.out.println("\nPrinting flipped matrix:");
             matrixObject.printMatrix();
         }
+    }
+    }
 
     public Matrix(int size) {
 
