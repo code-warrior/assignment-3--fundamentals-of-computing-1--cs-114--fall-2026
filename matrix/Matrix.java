@@ -6,7 +6,9 @@ public class Matrix {
   }
 
   private void swap(int x1, int y1, int x2, int y2){
-
+    int temp = newArray[x1][y1];
+    newArray[x1][y1] = newArray[x2][y2];
+    newArray[x2][y2] = temp;
   }
 
   public void printMatrix(){
@@ -15,7 +17,6 @@ public class Matrix {
         System.out.print("\u001B[33m" + newArray[i][j] + "\t\u001B[0m");
       else
         System.out.print("\u001B[0m" + newArray[i][j] + "\t");
-
 
       if ((newArray.length - 1) == j){
         j = -1;
