@@ -7,14 +7,14 @@ public class Diamond {
     int n = input.nextInt();
 
     if (n % 2 == 1) {
-      // Odd: no spaces between stars, 1, 3, 5, ... n, ... 3, 1
+
       for (int row = 0; row < n; row++) {
         int stars = (row <= n / 2) ? 2 * row + 1 : 2 * (n - 1 - row) + 1;
         int spaces = (n - stars) / 2;
         printRow(spaces, stars, "*");
       }
     } else {
-      // Even: stars separated by spaces
+
       for (int row = 0; row < n; row++) {
         int stars = (row <= n / 2) ? 2 * row + 1 : 2 * (n - row) - 1;
         int spaces = (n - stars) / 2;

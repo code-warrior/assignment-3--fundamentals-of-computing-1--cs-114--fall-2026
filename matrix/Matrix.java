@@ -14,13 +14,14 @@ public class Matrix {
 
     public void printMatrix() {
         int n = matrix.length;
+
         int width = String.valueOf(n * n).length() + 1;
         for (int row = 0; row < n; row++) {
             for (int col = 0; col < n; col++) {
                 String cell = String.format("%" + width + "d", matrix[row][col]);
                 if (row + col == n - 1) {
-                    // Top-right to bottom-left diagonal in yellow
                     System.out.print("\u001B[33m" + cell + "\u001B[0m");
+
                 } else {
                     System.out.print(cell);
                 }
@@ -43,8 +44,7 @@ public class Matrix {
         int n = matrix.length;
         for (int row = 0; row < n; row++) {
             for (int col = 0; col < n; col++) {
-                // Only the cells above the diagonal; each swaps with its mirror
-                // across the diagonal. Diagonal cells (row + col == n - 1) are untouched.
+
                 if (row + col < n - 1) {
                     swap(row, col, n - 1 - col, n - 1 - row);
                 }
