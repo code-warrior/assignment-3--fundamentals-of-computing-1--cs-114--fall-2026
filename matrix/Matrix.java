@@ -45,8 +45,9 @@ public class Matrix {
         int n = matrix.length;
         for (int row = 0; row < n; row++) {
             for (int col = 0; col < n; col++) {
-
-                swap(row, col, n - 1 - col, n - 1 - col);
+                if (row < n - 1 - col) {
+                    swap(row, col, n - 1 - col, n - 1 - col);
+                }
             }
         }
     }

@@ -10,11 +10,11 @@ public class RunMatrix {
     } while (size <= 0);
 
     Matrix m = new Matrix(size);
-    m.printMatrix(); // all 0s
+    m.printMatrix();
     m.populateMatrix();
-    m.printMatrix(); // 1 to size*size
+    m.printMatrix();
     m.flipMatrix();
-    m.printMatrix(); // flipped
+    m.printMatrix();
     input.close();
   }
 }
