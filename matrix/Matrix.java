@@ -44,6 +44,19 @@ public class Matrix {
   }
 
   public void flipMatrix(){
+    int total = 0;
 
+    for (int i = 0, j = 0; i < newArray.length; j++){
+      total += 1;
+
+      if ((((newArray.length * newArray.length)/2) >= total) && ((newArray.length - 1) != (i + j))){
+        swap(i, j, (newArray.length - 1) - i, (newArray.length - 1) - j);
+      }
+
+      if ((newArray.length - 1) == j){
+        j = -1;
+        i += 1;
+      }
+    }
   }
 }
