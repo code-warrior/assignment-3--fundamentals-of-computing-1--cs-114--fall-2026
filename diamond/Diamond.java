@@ -14,7 +14,9 @@ public class Diamond {
         starTotal = (userInput - curLoop) * 2;
     }
     else{
+      int center = userInput / 2;
 
+      starTotal = (center - (int) Math.abs(center - curLoop)) * 2 + 1;
     }
   }
   public static void main(String[] args) {
