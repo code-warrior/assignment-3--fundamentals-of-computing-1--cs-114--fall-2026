@@ -9,7 +9,7 @@ public class RunMatrix {
     int size = input.nextInt();
 
     while (size <= 0) {
-      System.out.println("Please enter a positive number:");
+      System.out.println("Enter a positive number:");
       size = input.nextInt();
     }
     Matrix myMatrix = new Matrix(size);

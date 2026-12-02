@@ -27,11 +27,11 @@ public class Matrix {
                 if (row + col == matrix.length - 1) {
 
                     System.out.print("\u001B[33m");
-                    System.out.printf("%4d", matrix[row][col]);
-                    System.out.print("\u001B[0m");
+                    System.out.print(matrix[row][col]);
+                    System.out.print("\u001B[0m ");
 
                 } else {
-                    System.out.printf("%4d", matrix[row][col] + "");
+                    System.out.print(matrix[row][col] + " ");
                 }
                 System.out.println();
             }
