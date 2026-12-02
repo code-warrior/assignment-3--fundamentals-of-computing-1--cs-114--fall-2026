@@ -16,6 +16,7 @@ public class Matrix {
       else
         System.out.print("\u001B[0m" + newArray[i][j] + "\t");
 
+
       if ((newArray.length - 1) == j){
         j = -1;
         i += 1;
@@ -27,7 +28,18 @@ public class Matrix {
   }
 
   public void populateMatrix(){
+    int total = 0;
 
+    for (int i = 0, j = 0; i < newArray.length; j++){
+      total += 1;
+
+      newArray[i][j] = total;
+
+      if ((newArray.length - 1) == j){
+        j = -1;
+        i += 1;
+      }
+    }
   }
 
   public void flipMatrix(){
