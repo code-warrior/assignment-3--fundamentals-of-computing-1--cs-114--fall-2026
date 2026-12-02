@@ -1,6 +1,5 @@
 import java.util.Scanner;
 
-
 public class Diamond {
   public static void main(String[] args) {
     Scanner scan = new Scanner(System.in);
@@ -15,7 +14,6 @@ public class Diamond {
       printOddDiamond(size);
     }
   }
-
 
   private static void printOddDiamond(int size) {
     int middleRow = size / 2;
@@ -34,7 +32,6 @@ public class Diamond {
     }
   }
 
-  
   private static void printEvenDiamond(int size) {
     int middleRow = size / 2;
 
