@@ -6,7 +6,12 @@ public class Diamond {
     int spaceTotal = 0;
 
     if (userInput % 2 == 0){
-
+      if (curLoop == 0 || curLoop == userInput)
+        starTotal = 1;
+      else if (curLoop <= (userInput/2))
+        starTotal = curLoop * 2;
+      else
+        starTotal = (userInput - curLoop) * 2;
     }
     else{
 
